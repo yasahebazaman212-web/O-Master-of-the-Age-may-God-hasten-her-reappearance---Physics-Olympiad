@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"static/chunks/422-3916b6a11658fcf5.js"
+3:"static/chunks/7228-88d9844ee47dfd19.js"
+4:"static/chunks/app/layout-c1a56e997852db1a.js"
+5:I[38757,["422","$2","7228","$3","7177","$4"],"ThemeProvider"]
+6:I[20771,["422","$2","7228","$3","7177","$4"],"AppShell"]
+7:I[57121,[],""]
+8:I[74581,[],""]
+c:I[61304,[],"ClientPageRoot"]
+d:"static/chunks/d3ac728e-8bc0639070bd3131.js"
+e:"static/chunks/4220-5e0919d3259529d3.js"
+f:"static/chunks/app/tutor/page-24bcf60656965584.js"
+10:I[23251,["7330","$d","422","$2","4220","$e","3669","$f"],"default"]
+13:I[90484,[],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[90484,[],"$16"]
+19:"MetadataBoundary"
+1a:I[90484,[],"$19"]
+1c:I[27123,[],"default",1]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/media/1abbc144918f74fd-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/media/558ca1a6aa3cb55e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/media/8c96cc4bd2a39381-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/css/6b3252942a096d5a.css","style"]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/css/885fc75fb62978eb.css","style"]
+a:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Lc",null,{"Component":"$10","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@11","$@12"]}}],null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":"tutor","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","tutor",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/css/6b3252942a096d5a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/css/885fc75fb62978eb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","className":"__variable_3b1a0a __variable_a4b57a dark","suppressHydrationWarning":true,"children":["$","body",null,{"className":"antialiased min-h-screen","children":["$","$L5",null,{"children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"VytnSbCZksEXJ25cFUoXg"}
+a:C
+11:{}
+12:"$b:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+15:null
+1b:[["$","title","0",{"children":"Physics Olympiad AI | آکادمی هوشمند المپیاد فیزیک"}],["$","meta","1",{"name":"description","content":"پلتفرم جامع و هوشمند آموزش فیزیک از سطح پایه و هالیدی تا المپیاد فیزیک ایران (مرحله اول، دوم و جهانی) به همراه ریاضیات فیزیک، بانک سؤال نامحدود، آزمایشگاه مجازی و معلم هوش مصنوعی."}],["$","link","2",{"rel":"manifest","href":"/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/manifest.webmanifest","crossOrigin":"$undefined"}]]

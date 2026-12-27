@@ -1,0 +1,8 @@
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/media/1abbc144918f74fd-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/media/558ca1a6aa3cb55e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/media/8c96cc4bd2a39381-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/css/6b3252942a096d5a.css","style"]
+:HL["/0-Master-of-the-Age-may-God-hasten-her-reappearance---Physics-Olympiad/_next/static/css/885fc75fb62978eb.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"learn","h":96,"c":"$Q2"}]]
+0:{"b":"VytnSbCZksEXJ25cFUoXg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

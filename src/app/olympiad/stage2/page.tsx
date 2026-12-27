@@ -4,10 +4,16 @@ import { db } from "@/db";
 import { exams } from "@/db/schema";
 import { eq } from "drizzle-orm";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
 
 export default async function Stage2Page() {
-  const [stage2Exam] = await db.select().from(exams).where(eq(exams.slug, "mock-stage-2")).limit(1);
+  let stage2Exam: any = null;
+  try {
+    const [res] = await db.select().from(exams).where(eq(exams.slug, "mock-stage-2")).limit(1);
+    stage2Exam = res;
+  } catch (err) {
+    console.warn("DB unavailable during build, using fallback:", err);
+  }
 
   return (
     <div className="max-w-6xl mx-auto space-y-6">

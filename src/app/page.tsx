@@ -24,16 +24,26 @@ import {
   BookOpenCheck,
 } from "lucide-react";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
+export default async function Home() {
 
-export default async function HomePage() {
-  const [[topicCount], [lessonCount], [qCount], [ksCount], [examCount]] = await Promise.all([
-    db.select({ value: count() }).from(curriculumTopics),
-    db.select({ value: count() }).from(lessons),
-    db.select({ value: count() }).from(questions),
-    db.select({ value: count() }).from(knowledgeSources),
-    db.select({ value: count() }).from(exams),
-  ]);
+  let topicCount = { value: 0 }, lessonCount = { value: 0 }, qCount = { value: 0 }, ksCount = { value: 0 }, examCount = { value: 0 };
+  try {
+    const [t, l, q, k, e] = await Promise.all([
+      db.select({ value: count() }).from(curriculumTopics),
+      db.select({ value: count() }).from(lessons),
+      db.select({ value: count() }).from(questions),
+      db.select({ value: count() }).from(knowledgeSources),
+      db.select({ value: count() }).from(exams),
+    ]);
+    topicCount = t[0] ?? topicCount;
+    lessonCount = l[0] ?? lessonCount;
+    qCount = q[0] ?? qCount;
+    ksCount = k[0] ?? ksCount;
+    examCount = e[0] ?? examCount;
+  } catch (err) {
+    console.warn("DB unavailable during build, using fallback counts:", err);
+  }
 
   const aiStatus = getAiEngineStatus();
 
